@@ -18,11 +18,11 @@
 </head>
 <body>
     <li>
-        <lu><a href="index.html">Home</a></lu>
-        <lu><a href="tabela.html">Visualizar</a></lu>
-        <lu><a href="login.html">Login</a></lu>
-        <lu><a href="conta.html">Conta</a></lu>
-        <lu><a href="help.html">Ajuda</a></lu>
+        <lu><a href="index.php">Home</a></lu>
+        <lu><a href="tabela.php">Visualizar</a></lu>
+        <lu><a href="login.php">Login</a></lu>
+        <lu><a href="conta.php">Conta</a></lu>
+        <lu><a href="help.php">Ajuda</a></lu>
     </li><br>
 
     <h1>Distro Based</h1>
