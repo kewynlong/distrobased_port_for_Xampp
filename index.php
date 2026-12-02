@@ -1,16 +1,13 @@
 <?php
-
-//oi
     session_start();
 ?>
 
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Distro Based</title>
 
     <style>
         li {
@@ -35,27 +32,25 @@
         Você não precisa fazer login para ver as informações. É o representante de uma distro? Faça o cadastro <a href="login.php">aqui</a>.
     </p>
 
-    debian
-    ubuntu
-    mint
-    slack
-    arch
-    artix
-    opensuse
-    redhat
-    fedora
-    void
-    zorin
-    pop
-    cachy
-    antix
-    yggdrasil
+    debian<br>
+    ubuntu<br>
+    mint<br>
+    slack<br>
+    arch<br>
+    artix<br>
+    opensuse<br>
+    redhat<br>
+    fedora<br>
+    void<br>
+    zorin<br>
+    pop<br>
+    cachy<br>
+    antix<br>
+    yggdrasil<br>
 
-    gnome
-    kde
-    hyprland
-    cinammon
-
-    
+    gnome<br>
+    kde<br>
+    hyprland<br>
+    cinnamon<br>
 </body>
 </html>

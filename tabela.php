@@ -5,10 +5,10 @@ mysqli_report(MYSQLI_REPORT_OFF);
 
 $conexao = mysqli_connect("localhost", "root", "", "meusite");
 
-//if (!$conexao) {
-//    echo "<h1>Erro de conexão</h1><p>Clique <a href='./login.php'>aqui</a> para voltar.</p>";
-//    exit;
-//}
+if (!$conexao) {
+    echo '<h1>Erro de conexão</h1><p>Verifique se o MySQL está iniciado no XAMPP e se o banco meusite foi importado.</p>';
+    exit;
+}
 
 mysqli_set_charset($conexao, "utf8mb4");
 
@@ -32,8 +32,8 @@ $resultado = $conexao->query("SELECT login, recomendacao_uso FROM usuarios ORDER
             </tr>
             <?php while ($linha = $resultado->fetch_assoc()): ?>
                 <tr>
-                    <td><?= htmlspecialchars($linha["login"]) ?></td>
-                    <td><?= htmlspecialchars($linha["recomendacao_uso"]) ?></td>
+                    <td><?= htmlspecialchars($linha["login"], ENT_QUOTES, "UTF-8") ?></td>
+                    <td><?= htmlspecialchars($linha["recomendacao_uso"], ENT_QUOTES, "UTF-8") ?></td>
                 </tr>
             <?php endwhile; ?>
         </table>
