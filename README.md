@@ -42,35 +42,4 @@ Chega de abrir 47 abas no navegador para descobrir se aquela distro "leve para P
 | Servidor | Apache / Nginx |
 | Versionamento | Git + GitHub |
 
----
 
-## 📁 Estrutura do projeto
-
-distrobased/
-├── public/ # Raiz pública (DocumentRoot)
-│ ├── index.php
-│ ├── assets/
-│ └── uploads/
-├── app/
-│ ├── Controllers/
-│ ├── Models/
-│ ├── Views/
-│ └── Helpers/
-├── config/
-│ └── config.example.php
-├── database/
-│ ├── schema.sql
-│ └── seeds.sql
-├── tests/
-└── README.md
-
-
-## 🤝 Como contribuir
-
-1. Faça um **fork** do projeto 🍴
-2. Crie uma branch para sua feature: `git checkout -b feature/minha-distro-favorita`
-3. Commit suas mudanças: `git commit -m "feat: adiciona suporte a NixOS"`
-4. Push para a branch: `git push origin feature/minha-distro-favorita`
-5. Abra um **Pull Request** 🚀
-
-> 💡 Dica compile o  Gentoo.
