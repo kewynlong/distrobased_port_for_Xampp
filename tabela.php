@@ -12,7 +12,26 @@ if (!$conexao) {
 
 mysqli_set_charset($conexao, "utf8mb4");
 
-$resultado = $conexao->query("SELECT login, recomendacao_uso FROM usuarios ORDER BY login");
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    $login = $_SESSION["login"] ?? "";
+    $recomendacao = trim($_POST["recomendacao_uso"] ?? "");
+
+    if ($login !== "" && $recomendacao !== "") {
+        $sql = "UPDATE usuarios 
+                SET recomendacao_uso = ? 
+                WHERE login = ?";
+
+        $consulta = mysqli_prepare($conexao, $sql);
+        mysqli_stmt_bind_param($consulta, "ss", $recomendacao, $login);
+        mysqli_stmt_execute($consulta);
+    }
+}
+
+$resultado = $conexao->query(
+    "SELECT login, recomendacao_uso 
+     FROM usuarios 
+     ORDER BY login"
+);
 ?>
 <!DOCTYPE html>
 <html lang="pt-br">
